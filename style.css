@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: rgb(5, 5, 70);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+}
+.choice{
+  height: 105px;
+  width: 105px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.choice:hover{
+  cursor: pointer;
+  background-color: black;
+}
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 60px;
+  gap: 20px;
+}
+#p {
+  height:20px;
+  width: 150px;
+  padding: 1rem;
+  background-color: blue;
+  color: bisque;
+  font-size: larger;
+  display: inline;
+  border: none;
+  border-radius: 8px;
+}
+.msg{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  margin: 1rem;
+}
+.score-board{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-size: 1.2rem;
+}
+
+
